@@ -1,0 +1,124 @@
+{
+  "v1_momentum": {
+    "trades": 227,
+    "win_rate_pct": 44.05,
+    "profit_factor": 1.044,
+    "expectancy_r": 0.0267,
+    "median_r": -0.3765,
+    "total_r": 6.06,
+    "net_pnl_usdt": 255.21,
+    "return_on_starting_equity_pct": 2.55,
+    "max_drawdown_realised_equity_pct": 9.67,
+    "average_days_held": 2.64,
+    "exit_reasons": {
+      "stop_loss": 98,
+      "take_profit_2r": 46,
+      "time_stop_4d": 83
+    }
+  },
+  "v1_score50": {
+    "trades": 131,
+    "win_rate_pct": 45.04,
+    "profit_factor": 1.107,
+    "expectancy_r": 0.0606,
+    "median_r": -0.6371,
+    "total_r": 7.94,
+    "net_pnl_usdt": 367.4,
+    "return_on_starting_equity_pct": 3.67,
+    "max_drawdown_realised_equity_pct": 6.16,
+    "average_days_held": 2.6,
+    "exit_reasons": {
+      "stop_loss": 56,
+      "take_profit_2r": 30,
+      "time_stop_4d": 45
+    }
+  },
+  "v1_partial_tp1": {
+    "trades": 241,
+    "win_rate_pct": 54.36,
+    "profit_factor": 0.967,
+    "expectancy_r": -0.0104,
+    "median_r": 0.2528,
+    "total_r": -2.51,
+    "net_pnl_usdt": -163.35,
+    "return_on_starting_equity_pct": -1.63,
+    "max_drawdown_realised_equity_pct": 8.03,
+    "average_days_held": 2.32,
+    "exit_reasons": {
+      "breakeven_after_tp1": 55,
+      "stop_loss": 88,
+      "take_profit_2r_after_tp1": 33,
+      "time_stop_4d": 41,
+      "time_stop_4d_after_tp1": 24
+    }
+  },
+  "v1_score50_partial": {
+    "trades": 134,
+    "win_rate_pct": 54.48,
+    "profit_factor": 1.001,
+    "expectancy_r": 0.0035,
+    "median_r": 0.2065,
+    "total_r": 0.47,
+    "net_pnl_usdt": 2.29,
+    "return_on_starting_equity_pct": 0.02,
+    "max_drawdown_realised_equity_pct": 4.35,
+    "average_days_held": 2.31,
+    "exit_reasons": {
+      "breakeven_after_tp1": 28,
+      "stop_loss": 47,
+      "take_profit_2r_after_tp1": 20,
+      "time_stop_4d": 26,
+      "time_stop_4d_after_tp1": 13
+    }
+  },
+  "pullback_reclaim": {
+    "trades": 81,
+    "win_rate_pct": 39.51,
+    "profit_factor": 0.905,
+    "expectancy_r": -0.0419,
+    "median_r": -0.6748,
+    "total_r": -3.39,
+    "net_pnl_usdt": -201.85,
+    "return_on_starting_equity_pct": -2.02,
+    "max_drawdown_realised_equity_pct": 6.83,
+    "average_days_held": 1.92,
+    "exit_reasons": {
+      "stop_loss": 40,
+      "take_profit_2r": 20,
+      "time_stop_4d": 21
+    }
+  },
+  "donchian_breakout": {
+    "trades": 48,
+    "win_rate_pct": 35.42,
+    "profit_factor": 0.893,
+    "expectancy_r": -0.0716,
+    "median_r": -1.0575,
+    "total_r": -3.44,
+    "net_pnl_usdt": -171.06,
+    "return_on_starting_equity_pct": -1.71,
+    "max_drawdown_realised_equity_pct": 3.56,
+    "average_days_held": 0.36,
+    "exit_reasons": {
+      "stop_loss": 31,
+      "take_profit_2r": 17
+    }
+  },
+  "mean_reversion": {
+    "trades": 19,
+    "win_rate_pct": 47.37,
+    "profit_factor": 1.041,
+    "expectancy_r": 0.0233,
+    "median_r": -0.2438,
+    "total_r": 0.44,
+    "net_pnl_usdt": 19.2,
+    "return_on_starting_equity_pct": 0.19,
+    "max_drawdown_realised_equity_pct": 2.61,
+    "average_days_held": 1.97,
+    "exit_reasons": {
+      "stop_loss": 8,
+      "take_profit_2r": 7,
+      "time_stop_4d": 4
+    }
+  }
+}

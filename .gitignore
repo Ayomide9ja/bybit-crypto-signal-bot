@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/cache/
+signals/*.json
+.env
+*.key
+*.pem
