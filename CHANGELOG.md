@@ -1,5 +1,24 @@
 # Changelog
 
+## v2 research — 19 Dec 2026
+
+- Ran a predeclared v2 research pass after challenging whether v1 was the
+  best possible construction: quantified v1 audit (cost drag, crowded
+  breadth ≥ 80% entries, correlated 3–4 position book), seven spot
+  variants, five futures long/short variants, and a literal 5–40
+  chart-points test. Hypotheses declared before testing in
+  `research/V2_HYPOTHESES.md` and `research/FUTURES_HYPOTHESES.md`.
+- **No variant passes the live gate** (PF ≥ 1.25, expectancy ≥ +0.10R,
+  ≥ 100 trades, validation positive, DD < 15% after costs). Scheduled
+  paper scanner unchanged.
+- Best candidate: F1 symmetric futures long/short (252 trades, PF 1.128,
+  +0.067R; validation PF 1.273, +0.128R) — paper forward test candidate,
+  not live money. Small-target 1H intraday and literal BTC point targets
+  fail after costs; minimum sensible target ~0.5% of price.
+- Full write-up in `docs/V2_RESEARCH.md`; machine-readable results in
+  `research/v2_results.json`, `research/futures_results.json`,
+  `research/points_results.json`.
+
 ## Personalization — 19 Dec 2026
 
 - Personalized the project as Ayomide Olaniran Timothy's (@Ayomide9ja) Bybit crypto signal bot across the README, source header and backtest metadata.

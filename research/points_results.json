@@ -1,0 +1,1757 @@
+{
+  "author": "Ayomide Olaniran Timothy (@Ayomide9ja)",
+  "declared_before_testing": "research/FUTURES_HYPOTHESES.md addendum",
+  "translation_table_latest_close": {
+    "BTCUSDT": {
+      "latest_close": 59612.76,
+      "atr14_4h_points": 1107.227635,
+      "points_as_pct": {
+        "5pts": 0.0084,
+        "20pts": 0.0335,
+        "40pts": 0.0671
+      },
+      "round_trip_taker_cost_points": 101.3417,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 304.0251
+    },
+    "ETHUSDT": {
+      "latest_close": 1665.49,
+      "atr14_4h_points": 34.320152,
+      "points_as_pct": {
+        "5pts": 0.3002,
+        "20pts": 1.2008,
+        "40pts": 2.4017
+      },
+      "round_trip_taker_cost_points": 2.8313,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 8.494
+    },
+    "SOLUSDT": {
+      "latest_close": 72.57,
+      "atr14_4h_points": 1.491539,
+      "points_as_pct": {
+        "5pts": 6.8899,
+        "20pts": 27.5596,
+        "40pts": 55.1192
+      },
+      "round_trip_taker_cost_points": 0.1234,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.3701
+    },
+    "XRPUSDT": {
+      "latest_close": 0.943,
+      "atr14_4h_points": 0.017421,
+      "points_as_pct": {
+        "5pts": 530.2227,
+        "20pts": 2120.8908,
+        "40pts": 4241.7815
+      },
+      "round_trip_taker_cost_points": 0.0016,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0048
+    },
+    "DOGEUSDT": {
+      "latest_close": 0.05933,
+      "atr14_4h_points": 0.001254,
+      "points_as_pct": {
+        "5pts": 8427.4397,
+        "20pts": 33709.759,
+        "40pts": 67419.518
+      },
+      "round_trip_taker_cost_points": 0.0001,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0003
+    },
+    "ADAUSDT": {
+      "latest_close": 0.1473,
+      "atr14_4h_points": 0.003192,
+      "points_as_pct": {
+        "5pts": 3394.4331,
+        "20pts": 13577.7325,
+        "40pts": 27155.465
+      },
+      "round_trip_taker_cost_points": 0.0003,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0008
+    },
+    "LINKUSDT": {
+      "latest_close": 9.211,
+      "atr14_4h_points": 0.198469,
+      "points_as_pct": {
+        "5pts": 54.2829,
+        "20pts": 217.1317,
+        "40pts": 434.2634
+      },
+      "round_trip_taker_cost_points": 0.0157,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.047
+    },
+    "AVAXUSDT": {
+      "latest_close": 6.586,
+      "atr14_4h_points": 0.141912,
+      "points_as_pct": {
+        "5pts": 75.9186,
+        "20pts": 303.6745,
+        "40pts": 607.3489
+      },
+      "round_trip_taker_cost_points": 0.0112,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0336
+    },
+    "DOTUSDT": {
+      "latest_close": 0.661,
+      "atr14_4h_points": 0.015341,
+      "points_as_pct": {
+        "5pts": 756.4297,
+        "20pts": 3025.7186,
+        "40pts": 6051.4372
+      },
+      "round_trip_taker_cost_points": 0.0011,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0034
+    },
+    "LTCUSDT": {
+      "latest_close": 43.89,
+      "atr14_4h_points": 0.898229,
+      "points_as_pct": {
+        "5pts": 11.3921,
+        "20pts": 45.5685,
+        "40pts": 91.1369
+      },
+      "round_trip_taker_cost_points": 0.0746,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.2238
+    },
+    "BCHUSDT": {
+      "latest_close": 213.0,
+      "atr14_4h_points": 4.885195,
+      "points_as_pct": {
+        "5pts": 2.3474,
+        "20pts": 9.3897,
+        "40pts": 18.7793
+      },
+      "round_trip_taker_cost_points": 0.3621,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 1.0863
+    },
+    "NEARUSDT": {
+      "latest_close": 3.141,
+      "atr14_4h_points": 0.095155,
+      "points_as_pct": {
+        "5pts": 159.185,
+        "20pts": 636.7399,
+        "40pts": 1273.4798
+      },
+      "round_trip_taker_cost_points": 0.0053,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.016
+    },
+    "UNIUSDT": {
+      "latest_close": 4.83,
+      "atr14_4h_points": 0.133593,
+      "points_as_pct": {
+        "5pts": 103.5197,
+        "20pts": 414.0787,
+        "40pts": 828.1573
+      },
+      "round_trip_taker_cost_points": 0.0082,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0246
+    },
+    "ATOMUSDT": {
+      "latest_close": 1.189,
+      "atr14_4h_points": 0.028756,
+      "points_as_pct": {
+        "5pts": 420.5214,
+        "20pts": 1682.0858,
+        "40pts": 3364.1716
+      },
+      "round_trip_taker_cost_points": 0.002,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0061
+    },
+    "FILUSDT": {
+      "latest_close": 0.5261,
+      "atr14_4h_points": 0.014461,
+      "points_as_pct": {
+        "5pts": 950.3897,
+        "20pts": 3801.5586,
+        "40pts": 7603.1173
+      },
+      "round_trip_taker_cost_points": 0.0009,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0027
+    },
+    "APTUSDT": {
+      "latest_close": 0.3866,
+      "atr14_4h_points": 0.009371,
+      "points_as_pct": {
+        "5pts": 1293.3264,
+        "20pts": 5173.3057,
+        "40pts": 10346.6115
+      },
+      "round_trip_taker_cost_points": 0.0007,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.002
+    },
+    "ARBUSDT": {
+      "latest_close": 0.1151,
+      "atr14_4h_points": 0.003106,
+      "points_as_pct": {
+        "5pts": 4344.0487,
+        "20pts": 17376.1946,
+        "40pts": 34752.3892
+      },
+      "round_trip_taker_cost_points": 0.0002,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0006
+    },
+    "OPUSDT": {
+      "latest_close": 0.0712,
+      "atr14_4h_points": 0.002352,
+      "points_as_pct": {
+        "5pts": 7022.4719,
+        "20pts": 28089.8876,
+        "40pts": 56179.7753
+      },
+      "round_trip_taker_cost_points": 0.0001,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0004
+    },
+    "INJUSDT": {
+      "latest_close": 6.102,
+      "atr14_4h_points": 0.197927,
+      "points_as_pct": {
+        "5pts": 81.9403,
+        "20pts": 327.7614,
+        "40pts": 655.5228
+      },
+      "round_trip_taker_cost_points": 0.0104,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0311
+    },
+    "SUIUSDT": {
+      "latest_close": 0.6704,
+      "atr14_4h_points": 0.015098,
+      "points_as_pct": {
+        "5pts": 745.8234,
+        "20pts": 2983.2936,
+        "40pts": 5966.5871
+      },
+      "round_trip_taker_cost_points": 0.0011,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0034
+    },
+    "SEIUSDT": {
+      "latest_close": 0.03688,
+      "atr14_4h_points": 0.001163,
+      "points_as_pct": {
+        "5pts": 13557.4837,
+        "20pts": 54229.9349,
+        "40pts": 108459.8698
+      },
+      "round_trip_taker_cost_points": 0.0001,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0002
+    },
+    "TIAUSDT": {
+      "latest_close": 0.3314,
+      "atr14_4h_points": 0.009956,
+      "points_as_pct": {
+        "5pts": 1508.7508,
+        "20pts": 6035.003,
+        "40pts": 12070.006
+      },
+      "round_trip_taker_cost_points": 0.0006,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0017
+    },
+    "PEPEUSDT": {
+      "latest_close": 3.59e-06,
+      "atr14_4h_points": 0.0,
+      "points_as_pct": {
+        "5pts": 139275766.0167,
+        "20pts": 557103064.0669,
+        "40pts": 1114206128.1337
+      },
+      "round_trip_taker_cost_points": 0.0,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0
+    },
+    "WIFUSDT": {
+      "latest_close": 0.1405,
+      "atr14_4h_points": 0.004365,
+      "points_as_pct": {
+        "5pts": 3558.7189,
+        "20pts": 14234.8754,
+        "40pts": 28469.7509
+      },
+      "round_trip_taker_cost_points": 0.0002,
+      "min_sensible_target_pct": 0.51,
+      "min_sensible_target_points": 0.0007
+    }
+  },
+  "points_tests": {
+    "tp20pts_sl20pts": {
+      "maker_2bps": {
+        "splits": {
+          "overall": {
+            "trades": 587,
+            "win_rate_pct": 42.08,
+            "profit_factor": 0.777,
+            "expectancy_r": -0.2789,
+            "t_stat": -7.13,
+            "total_r": -163.71,
+            "return_on_starting_equity_pct": -11.22,
+            "max_drawdown_realised_equity_pct": 14.98,
+            "average_days_held": 0.2,
+            "exit_reasons": {
+              "stop_loss": 330,
+              "time_stop": 21,
+              "take_profit": 236
+            }
+          },
+          "development_2023_2024": {
+            "trades": 382,
+            "win_rate_pct": 39.79,
+            "profit_factor": 0.796,
+            "expectancy_r": -0.3622,
+            "t_stat": -7.63,
+            "total_r": -138.35,
+            "return_on_starting_equity_pct": -5.74,
+            "max_drawdown_realised_equity_pct": 9.46,
+            "average_days_held": 0.2,
+            "exit_reasons": {
+              "stop_loss": 221,
+              "time_stop": 18,
+              "take_profit": 143
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 205,
+            "win_rate_pct": 46.34,
+            "profit_factor": 0.752,
+            "expectancy_r": -0.1237,
+            "t_stat": -1.83,
+            "total_r": -25.36,
+            "return_on_starting_equity_pct": -5.48,
+            "max_drawdown_realised_equity_pct": 7.72,
+            "average_days_held": 0.21,
+            "exit_reasons": {
+              "take_profit": 93,
+              "stop_loss": 109,
+              "time_stop": 3
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 275,
+              "win_rate_pct": 34.91,
+              "profit_factor": 0.687,
+              "expectancy_r": -0.4986,
+              "t_stat": -9.48,
+              "total_r": -137.12,
+              "return_on_starting_equity_pct": -6.23,
+              "max_drawdown_realised_equity_pct": 8.29,
+              "average_days_held": 0.22,
+              "exit_reasons": {
+                "stop_loss": 171,
+                "time_stop": 17,
+                "take_profit": 87
+              }
+            },
+            "2024": {
+              "trades": 107,
+              "win_rate_pct": 52.34,
+              "profit_factor": 1.06,
+              "expectancy_r": -0.0115,
+              "t_stat": -0.12,
+              "total_r": -1.23,
+              "return_on_starting_equity_pct": 0.49,
+              "max_drawdown_realised_equity_pct": 1.97,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "stop_loss": 50,
+                "take_profit": 56,
+                "time_stop": 1
+              }
+            },
+            "2025": {
+              "trades": 100,
+              "win_rate_pct": 44.0,
+              "profit_factor": 0.632,
+              "expectancy_r": -0.1748,
+              "t_stat": -1.81,
+              "total_r": -17.48,
+              "return_on_starting_equity_pct": -3.89,
+              "max_drawdown_realised_equity_pct": 4.74,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "take_profit": 44,
+                "stop_loss": 56
+              }
+            },
+            "2026": {
+              "trades": 105,
+              "win_rate_pct": 48.57,
+              "profit_factor": 0.862,
+              "expectancy_r": -0.0751,
+              "t_stat": -0.79,
+              "total_r": -7.88,
+              "return_on_starting_equity_pct": -1.59,
+              "max_drawdown_realised_equity_pct": 3.99,
+              "average_days_held": 0.27,
+              "exit_reasons": {
+                "take_profit": 49,
+                "stop_loss": 53,
+                "time_stop": 3
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": true
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 153,
+            "win_rate_pct": 26.14,
+            "profit_factor": 0.102,
+            "expectancy_r": -0.8012,
+            "t_stat": -14.19,
+            "total_r": -122.58,
+            "return_on_starting_equity_pct": -2.9,
+            "max_drawdown_realised_equity_pct": 2.9,
+            "average_days_held": 0.04,
+            "exit_reasons": {
+              "stop_loss": 113,
+              "take_profit": 40
+            }
+          },
+          "ETHUSDT": {
+            "trades": 434,
+            "win_rate_pct": 47.7,
+            "profit_factor": 0.823,
+            "expectancy_r": -0.0948,
+            "t_stat": -2.07,
+            "total_r": -41.13,
+            "return_on_starting_equity_pct": -8.32,
+            "max_drawdown_realised_equity_pct": 12.37,
+            "average_days_held": 0.26,
+            "exit_reasons": {
+              "time_stop": 21,
+              "take_profit": 196,
+              "stop_loss": 217
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1473,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 886
+        }
+      },
+      "mixed_4bps": {
+        "splits": {
+          "overall": {
+            "trades": 434,
+            "win_rate_pct": 47.47,
+            "profit_factor": 0.748,
+            "expectancy_r": -0.1391,
+            "t_stat": -3.1,
+            "total_r": -60.36,
+            "return_on_starting_equity_pct": -12.44,
+            "max_drawdown_realised_equity_pct": 16.06,
+            "average_days_held": 0.26,
+            "exit_reasons": {
+              "time_stop": 21,
+              "take_profit": 196,
+              "stop_loss": 217
+            }
+          },
+          "development_2023_2024": {
+            "trades": 229,
+            "win_rate_pct": 48.47,
+            "profit_factor": 0.806,
+            "expectancy_r": -0.112,
+            "t_stat": -1.83,
+            "total_r": -25.65,
+            "return_on_starting_equity_pct": -5.11,
+            "max_drawdown_realised_equity_pct": 8.24,
+            "average_days_held": 0.3,
+            "exit_reasons": {
+              "time_stop": 18,
+              "take_profit": 103,
+              "stop_loss": 108
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 205,
+            "win_rate_pct": 46.34,
+            "profit_factor": 0.682,
+            "expectancy_r": -0.1693,
+            "t_stat": -2.57,
+            "total_r": -34.71,
+            "return_on_starting_equity_pct": -7.33,
+            "max_drawdown_realised_equity_pct": 9.38,
+            "average_days_held": 0.21,
+            "exit_reasons": {
+              "take_profit": 93,
+              "stop_loss": 109,
+              "time_stop": 3
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 122,
+              "win_rate_pct": 45.08,
+              "profit_factor": 0.738,
+              "expectancy_r": -0.1514,
+              "t_stat": -1.85,
+              "total_r": -18.47,
+              "return_on_starting_equity_pct": -4.59,
+              "max_drawdown_realised_equity_pct": 6.7,
+              "average_days_held": 0.44,
+              "exit_reasons": {
+                "time_stop": 17,
+                "take_profit": 47,
+                "stop_loss": 58
+              }
+            },
+            "2024": {
+              "trades": 107,
+              "win_rate_pct": 52.34,
+              "profit_factor": 0.941,
+              "expectancy_r": -0.067,
+              "t_stat": -0.73,
+              "total_r": -7.17,
+              "return_on_starting_equity_pct": -0.52,
+              "max_drawdown_realised_equity_pct": 2.21,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "stop_loss": 50,
+                "take_profit": 56,
+                "time_stop": 1
+              }
+            },
+            "2025": {
+              "trades": 100,
+              "win_rate_pct": 44.0,
+              "profit_factor": 0.566,
+              "expectancy_r": -0.226,
+              "t_stat": -2.41,
+              "total_r": -22.6,
+              "return_on_starting_equity_pct": -4.82,
+              "max_drawdown_realised_equity_pct": 5.48,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "take_profit": 44,
+                "stop_loss": 56
+              }
+            },
+            "2026": {
+              "trades": 105,
+              "win_rate_pct": 48.57,
+              "profit_factor": 0.79,
+              "expectancy_r": -0.1154,
+              "t_stat": -1.25,
+              "total_r": -12.11,
+              "return_on_starting_equity_pct": -2.51,
+              "max_drawdown_realised_equity_pct": 4.71,
+              "average_days_held": 0.27,
+              "exit_reasons": {
+                "take_profit": 49,
+                "stop_loss": 53,
+                "time_stop": 3
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 0
+          },
+          "ETHUSDT": {
+            "trades": 434,
+            "win_rate_pct": 47.47,
+            "profit_factor": 0.748,
+            "expectancy_r": -0.1391,
+            "t_stat": -3.1,
+            "total_r": -60.36,
+            "return_on_starting_equity_pct": -12.44,
+            "max_drawdown_realised_equity_pct": 16.06,
+            "average_days_held": 0.26,
+            "exit_reasons": {
+              "time_stop": 21,
+              "take_profit": 196,
+              "stop_loss": 217
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1592,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 1158
+        }
+      },
+      "taker_8.5bps": {
+        "splits": {
+          "overall": {
+            "trades": 434,
+            "win_rate_pct": 46.54,
+            "profit_factor": 0.602,
+            "expectancy_r": -0.2311,
+            "t_stat": -5.42,
+            "total_r": -100.28,
+            "return_on_starting_equity_pct": -20.59,
+            "max_drawdown_realised_equity_pct": 23.44,
+            "average_days_held": 0.26,
+            "exit_reasons": {
+              "time_stop": 21,
+              "take_profit": 196,
+              "stop_loss": 217
+            }
+          },
+          "development_2023_2024": {
+            "trades": 229,
+            "win_rate_pct": 47.16,
+            "profit_factor": 0.651,
+            "expectancy_r": -0.2018,
+            "t_stat": -3.46,
+            "total_r": -46.21,
+            "return_on_starting_equity_pct": -9.88,
+            "max_drawdown_realised_equity_pct": 11.62,
+            "average_days_held": 0.3,
+            "exit_reasons": {
+              "time_stop": 18,
+              "take_profit": 103,
+              "stop_loss": 108
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 205,
+            "win_rate_pct": 45.85,
+            "profit_factor": 0.544,
+            "expectancy_r": -0.2637,
+            "t_stat": -4.22,
+            "total_r": -54.07,
+            "return_on_starting_equity_pct": -10.71,
+            "max_drawdown_realised_equity_pct": 12.24,
+            "average_days_held": 0.21,
+            "exit_reasons": {
+              "take_profit": 93,
+              "stop_loss": 109,
+              "time_stop": 3
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 122,
+              "win_rate_pct": 42.62,
+              "profit_factor": 0.618,
+              "expectancy_r": -0.2201,
+              "t_stat": -2.78,
+              "total_r": -26.85,
+              "return_on_starting_equity_pct": -7.18,
+              "max_drawdown_realised_equity_pct": 8.96,
+              "average_days_held": 0.44,
+              "exit_reasons": {
+                "time_stop": 17,
+                "take_profit": 47,
+                "stop_loss": 58
+              }
+            },
+            "2024": {
+              "trades": 107,
+              "win_rate_pct": 52.34,
+              "profit_factor": 0.716,
+              "expectancy_r": -0.181,
+              "t_stat": -2.09,
+              "total_r": -19.36,
+              "return_on_starting_equity_pct": -2.7,
+              "max_drawdown_realised_equity_pct": 2.98,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "stop_loss": 50,
+                "take_profit": 56,
+                "time_stop": 1
+              }
+            },
+            "2025": {
+              "trades": 100,
+              "win_rate_pct": 44.0,
+              "profit_factor": 0.438,
+              "expectancy_r": -0.3307,
+              "t_stat": -3.75,
+              "total_r": -33.07,
+              "return_on_starting_equity_pct": -6.48,
+              "max_drawdown_realised_equity_pct": 6.75,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "take_profit": 44,
+                "stop_loss": 56
+              }
+            },
+            "2026": {
+              "trades": 105,
+              "win_rate_pct": 47.62,
+              "profit_factor": 0.646,
+              "expectancy_r": -0.2,
+              "t_stat": -2.26,
+              "total_r": -21.0,
+              "return_on_starting_equity_pct": -4.23,
+              "max_drawdown_realised_equity_pct": 5.88,
+              "average_days_held": 0.27,
+              "exit_reasons": {
+                "take_profit": 49,
+                "stop_loss": 53,
+                "time_stop": 3
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 0
+          },
+          "ETHUSDT": {
+            "trades": 434,
+            "win_rate_pct": 46.54,
+            "profit_factor": 0.602,
+            "expectancy_r": -0.2311,
+            "t_stat": -5.42,
+            "total_r": -100.28,
+            "return_on_starting_equity_pct": -20.59,
+            "max_drawdown_realised_equity_pct": 23.44,
+            "average_days_held": 0.26,
+            "exit_reasons": {
+              "time_stop": 21,
+              "take_profit": 196,
+              "stop_loss": 217
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1592,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 1158
+        }
+      }
+    },
+    "tp40pts_sl40pts": {
+      "maker_2bps": {
+        "splits": {
+          "overall": {
+            "trades": 735,
+            "win_rate_pct": 36.19,
+            "profit_factor": 0.681,
+            "expectancy_r": -0.3902,
+            "t_stat": -11.97,
+            "total_r": -286.82,
+            "return_on_starting_equity_pct": -22.95,
+            "max_drawdown_realised_equity_pct": 25.39,
+            "average_days_held": 0.3,
+            "exit_reasons": {
+              "stop_loss": 410,
+              "time_stop": 89,
+              "take_profit": 236
+            }
+          },
+          "development_2023_2024": {
+            "trades": 506,
+            "win_rate_pct": 35.38,
+            "profit_factor": 0.642,
+            "expectancy_r": -0.4328,
+            "t_stat": -11.26,
+            "total_r": -219.0,
+            "return_on_starting_equity_pct": -14.81,
+            "max_drawdown_realised_equity_pct": 19.32,
+            "average_days_held": 0.26,
+            "exit_reasons": {
+              "stop_loss": 290,
+              "time_stop": 57,
+              "take_profit": 159
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 229,
+            "win_rate_pct": 37.99,
+            "profit_factor": 0.734,
+            "expectancy_r": -0.2961,
+            "t_stat": -4.88,
+            "total_r": -67.82,
+            "return_on_starting_equity_pct": -8.14,
+            "max_drawdown_realised_equity_pct": 9.56,
+            "average_days_held": 0.38,
+            "exit_reasons": {
+              "take_profit": 77,
+              "stop_loss": 120,
+              "time_stop": 32
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 298,
+              "win_rate_pct": 34.56,
+              "profit_factor": 0.452,
+              "expectancy_r": -0.4278,
+              "t_stat": -9.1,
+              "total_r": -127.48,
+              "return_on_starting_equity_pct": -14.57,
+              "max_drawdown_realised_equity_pct": 16.77,
+              "average_days_held": 0.31,
+              "exit_reasons": {
+                "stop_loss": 165,
+                "time_stop": 49,
+                "take_profit": 84
+              }
+            },
+            "2024": {
+              "trades": 208,
+              "win_rate_pct": 36.54,
+              "profit_factor": 0.984,
+              "expectancy_r": -0.44,
+              "t_stat": -6.76,
+              "total_r": -91.52,
+              "return_on_starting_equity_pct": -0.24,
+              "max_drawdown_realised_equity_pct": 3.19,
+              "average_days_held": 0.19,
+              "exit_reasons": {
+                "stop_loss": 125,
+                "take_profit": 75,
+                "time_stop": 8
+              }
+            },
+            "2025": {
+              "trades": 91,
+              "win_rate_pct": 42.86,
+              "profit_factor": 0.682,
+              "expectancy_r": -0.1701,
+              "t_stat": -1.7,
+              "total_r": -15.48,
+              "return_on_starting_equity_pct": -4.86,
+              "max_drawdown_realised_equity_pct": 5.6,
+              "average_days_held": 0.37,
+              "exit_reasons": {
+                "take_profit": 36,
+                "stop_loss": 49,
+                "time_stop": 6
+              }
+            },
+            "2026": {
+              "trades": 138,
+              "win_rate_pct": 34.78,
+              "profit_factor": 0.785,
+              "expectancy_r": -0.3793,
+              "t_stat": -5.02,
+              "total_r": -52.34,
+              "return_on_starting_equity_pct": -3.28,
+              "max_drawdown_realised_equity_pct": 5.03,
+              "average_days_held": 0.38,
+              "exit_reasons": {
+                "take_profit": 41,
+                "time_stop": 26,
+                "stop_loss": 71
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 344,
+            "win_rate_pct": 27.91,
+            "profit_factor": 0.204,
+            "expectancy_r": -0.7071,
+            "t_stat": -16.98,
+            "total_r": -243.23,
+            "return_on_starting_equity_pct": -6.37,
+            "max_drawdown_realised_equity_pct": 6.37,
+            "average_days_held": 0.05,
+            "exit_reasons": {
+              "stop_loss": 247,
+              "take_profit": 97
+            }
+          },
+          "ETHUSDT": {
+            "trades": 391,
+            "win_rate_pct": 43.48,
+            "profit_factor": 0.74,
+            "expectancy_r": -0.1115,
+            "t_stat": -2.5,
+            "total_r": -43.59,
+            "return_on_starting_equity_pct": -16.59,
+            "max_drawdown_realised_equity_pct": 19.39,
+            "average_days_held": 0.51,
+            "exit_reasons": {
+              "time_stop": 89,
+              "take_profit": 139,
+              "stop_loss": 163
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1318,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 583
+        }
+      },
+      "mixed_4bps": {
+        "splits": {
+          "overall": {
+            "trades": 539,
+            "win_rate_pct": 40.63,
+            "profit_factor": 0.661,
+            "expectancy_r": -0.2778,
+            "t_stat": -7.4,
+            "total_r": -149.74,
+            "return_on_starting_equity_pct": -23.74,
+            "max_drawdown_realised_equity_pct": 26.14,
+            "average_days_held": 0.39,
+            "exit_reasons": {
+              "stop_loss": 259,
+              "time_stop": 89,
+              "take_profit": 191
+            }
+          },
+          "development_2023_2024": {
+            "trades": 356,
+            "win_rate_pct": 39.33,
+            "profit_factor": 0.623,
+            "expectancy_r": -0.3442,
+            "t_stat": -7.64,
+            "total_r": -122.54,
+            "return_on_starting_equity_pct": -15.01,
+            "max_drawdown_realised_equity_pct": 19.64,
+            "average_days_held": 0.35,
+            "exit_reasons": {
+              "stop_loss": 177,
+              "time_stop": 57,
+              "take_profit": 122
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 183,
+            "win_rate_pct": 43.17,
+            "profit_factor": 0.711,
+            "expectancy_r": -0.1486,
+            "t_stat": -2.24,
+            "total_r": -27.2,
+            "return_on_starting_equity_pct": -8.74,
+            "max_drawdown_realised_equity_pct": 10.18,
+            "average_days_held": 0.46,
+            "exit_reasons": {
+              "take_profit": 69,
+              "stop_loss": 82,
+              "time_stop": 32
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 255,
+              "win_rate_pct": 34.51,
+              "profit_factor": 0.41,
+              "expectancy_r": -0.4786,
+              "t_stat": -9.89,
+              "total_r": -122.05,
+              "return_on_starting_equity_pct": -15.72,
+              "max_drawdown_realised_equity_pct": 17.9,
+              "average_days_held": 0.35,
+              "exit_reasons": {
+                "stop_loss": 134,
+                "time_stop": 49,
+                "take_profit": 72
+              }
+            },
+            "2024": {
+              "trades": 101,
+              "win_rate_pct": 51.49,
+              "profit_factor": 1.054,
+              "expectancy_r": -0.0049,
+              "t_stat": -0.05,
+              "total_r": -0.49,
+              "return_on_starting_equity_pct": 0.71,
+              "max_drawdown_realised_equity_pct": 2.45,
+              "average_days_held": 0.34,
+              "exit_reasons": {
+                "stop_loss": 43,
+                "take_profit": 50,
+                "time_stop": 8
+              }
+            },
+            "2025": {
+              "trades": 91,
+              "win_rate_pct": 42.86,
+              "profit_factor": 0.644,
+              "expectancy_r": -0.196,
+              "t_stat": -1.99,
+              "total_r": -17.84,
+              "return_on_starting_equity_pct": -5.53,
+              "max_drawdown_realised_equity_pct": 6.19,
+              "average_days_held": 0.37,
+              "exit_reasons": {
+                "take_profit": 36,
+                "stop_loss": 49,
+                "time_stop": 6
+              }
+            },
+            "2026": {
+              "trades": 92,
+              "win_rate_pct": 43.48,
+              "profit_factor": 0.782,
+              "expectancy_r": -0.1017,
+              "t_stat": -1.14,
+              "total_r": -9.36,
+              "return_on_starting_equity_pct": -3.2,
+              "max_drawdown_realised_equity_pct": 4.93,
+              "average_days_held": 0.55,
+              "exit_reasons": {
+                "take_profit": 33,
+                "time_stop": 26,
+                "stop_loss": 33
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 148,
+            "win_rate_pct": 35.14,
+            "profit_factor": 0.157,
+            "expectancy_r": -0.6573,
+            "t_stat": -10.64,
+            "total_r": -97.28,
+            "return_on_starting_equity_pct": -4.32,
+            "max_drawdown_realised_equity_pct": 4.32,
+            "average_days_held": 0.07,
+            "exit_reasons": {
+              "stop_loss": 96,
+              "take_profit": 52
+            }
+          },
+          "ETHUSDT": {
+            "trades": 391,
+            "win_rate_pct": 42.71,
+            "profit_factor": 0.701,
+            "expectancy_r": -0.1342,
+            "t_stat": -3.05,
+            "total_r": -52.46,
+            "return_on_starting_equity_pct": -19.43,
+            "max_drawdown_realised_equity_pct": 22.08,
+            "average_days_held": 0.51,
+            "exit_reasons": {
+              "time_stop": 89,
+              "take_profit": 139,
+              "stop_loss": 163
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1424,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 885
+        }
+      },
+      "taker_8.5bps": {
+        "splits": {
+          "overall": {
+            "trades": 391,
+            "win_rate_pct": 41.43,
+            "profit_factor": 0.618,
+            "expectancy_r": -0.1831,
+            "t_stat": -4.27,
+            "total_r": -71.59,
+            "return_on_starting_equity_pct": -26.22,
+            "max_drawdown_realised_equity_pct": 28.53,
+            "average_days_held": 0.51,
+            "exit_reasons": {
+              "time_stop": 89,
+              "take_profit": 139,
+              "stop_loss": 163
+            }
+          },
+          "development_2023_2024": {
+            "trades": 208,
+            "win_rate_pct": 40.87,
+            "profit_factor": 0.609,
+            "expectancy_r": -0.1695,
+            "t_stat": -2.97,
+            "total_r": -35.26,
+            "return_on_starting_equity_pct": -14.52,
+            "max_drawdown_realised_equity_pct": 18.33,
+            "average_days_held": 0.55,
+            "exit_reasons": {
+              "time_stop": 57,
+              "take_profit": 70,
+              "stop_loss": 81
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 183,
+            "win_rate_pct": 42.08,
+            "profit_factor": 0.628,
+            "expectancy_r": -0.1986,
+            "t_stat": -3.07,
+            "total_r": -36.34,
+            "return_on_starting_equity_pct": -11.7,
+            "max_drawdown_realised_equity_pct": 12.98,
+            "average_days_held": 0.46,
+            "exit_reasons": {
+              "take_profit": 69,
+              "stop_loss": 82,
+              "time_stop": 32
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 107,
+              "win_rate_pct": 30.84,
+              "profit_factor": 0.419,
+              "expectancy_r": -0.2656,
+              "t_stat": -3.81,
+              "total_r": -28.42,
+              "return_on_starting_equity_pct": -13.29,
+              "max_drawdown_realised_equity_pct": 15.52,
+              "average_days_held": 0.75,
+              "exit_reasons": {
+                "time_stop": 49,
+                "take_profit": 20,
+                "stop_loss": 38
+              }
+            },
+            "2024": {
+              "trades": 101,
+              "win_rate_pct": 51.49,
+              "profit_factor": 0.914,
+              "expectancy_r": -0.0677,
+              "t_stat": -0.75,
+              "total_r": -6.84,
+              "return_on_starting_equity_pct": -1.23,
+              "max_drawdown_realised_equity_pct": 3.47,
+              "average_days_held": 0.34,
+              "exit_reasons": {
+                "stop_loss": 43,
+                "take_profit": 50,
+                "time_stop": 8
+              }
+            },
+            "2025": {
+              "trades": 91,
+              "win_rate_pct": 41.76,
+              "profit_factor": 0.566,
+              "expectancy_r": -0.2516,
+              "t_stat": -2.63,
+              "total_r": -22.9,
+              "return_on_starting_equity_pct": -7.09,
+              "max_drawdown_realised_equity_pct": 7.69,
+              "average_days_held": 0.37,
+              "exit_reasons": {
+                "take_profit": 36,
+                "stop_loss": 49,
+                "time_stop": 6
+              }
+            },
+            "2026": {
+              "trades": 92,
+              "win_rate_pct": 42.39,
+              "profit_factor": 0.694,
+              "expectancy_r": -0.1461,
+              "t_stat": -1.67,
+              "total_r": -13.44,
+              "return_on_starting_equity_pct": -4.62,
+              "max_drawdown_realised_equity_pct": 6.15,
+              "average_days_held": 0.55,
+              "exit_reasons": {
+                "take_profit": 33,
+                "time_stop": 26,
+                "stop_loss": 33
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 0
+          },
+          "ETHUSDT": {
+            "trades": 391,
+            "win_rate_pct": 41.43,
+            "profit_factor": 0.618,
+            "expectancy_r": -0.1831,
+            "t_stat": -4.27,
+            "total_r": -71.59,
+            "return_on_starting_equity_pct": -26.22,
+            "max_drawdown_realised_equity_pct": 28.53,
+            "average_days_held": 0.51,
+            "exit_reasons": {
+              "time_stop": 89,
+              "take_profit": 139,
+              "stop_loss": 163
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1549,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 1158
+        }
+      }
+    },
+    "tp40pts_sl20pts": {
+      "maker_2bps": {
+        "splits": {
+          "overall": {
+            "trades": 1022,
+            "win_rate_pct": 20.94,
+            "profit_factor": 0.687,
+            "expectancy_r": -0.7181,
+            "t_stat": -20.96,
+            "total_r": -733.88,
+            "return_on_starting_equity_pct": -19.68,
+            "max_drawdown_realised_equity_pct": 23.35,
+            "average_days_held": 0.17,
+            "exit_reasons": {
+              "stop_loss": 792,
+              "time_stop": 43,
+              "take_profit": 187
+            }
+          },
+          "development_2023_2024": {
+            "trades": 593,
+            "win_rate_pct": 21.25,
+            "profit_factor": 0.697,
+            "expectancy_r": -0.6932,
+            "t_stat": -15.37,
+            "total_r": -411.07,
+            "return_on_starting_equity_pct": -10.77,
+            "max_drawdown_realised_equity_pct": 16.06,
+            "average_days_held": 0.17,
+            "exit_reasons": {
+              "stop_loss": 453,
+              "time_stop": 31,
+              "take_profit": 109
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 429,
+            "win_rate_pct": 20.51,
+            "profit_factor": 0.673,
+            "expectancy_r": -0.7525,
+            "t_stat": -14.27,
+            "total_r": -322.82,
+            "return_on_starting_equity_pct": -8.9,
+            "max_drawdown_realised_equity_pct": 10.43,
+            "average_days_held": 0.16,
+            "exit_reasons": {
+              "stop_loss": 339,
+              "take_profit": 78,
+              "time_stop": 12
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 309,
+              "win_rate_pct": 23.3,
+              "profit_factor": 0.565,
+              "expectancy_r": -0.5923,
+              "t_stat": -10.16,
+              "total_r": -183.02,
+              "return_on_starting_equity_pct": -10.09,
+              "max_drawdown_realised_equity_pct": 12.99,
+              "average_days_held": 0.23,
+              "exit_reasons": {
+                "stop_loss": 225,
+                "time_stop": 28,
+                "take_profit": 56
+              }
+            },
+            "2024": {
+              "trades": 284,
+              "win_rate_pct": 19.01,
+              "profit_factor": 0.945,
+              "expectancy_r": -0.803,
+              "t_stat": -11.62,
+              "total_r": -228.05,
+              "return_on_starting_equity_pct": -0.68,
+              "max_drawdown_realised_equity_pct": 3.61,
+              "average_days_held": 0.11,
+              "exit_reasons": {
+                "stop_loss": 228,
+                "take_profit": 53,
+                "time_stop": 3
+              }
+            },
+            "2025": {
+              "trades": 173,
+              "win_rate_pct": 18.5,
+              "profit_factor": 0.654,
+              "expectancy_r": -0.735,
+              "t_stat": -8.42,
+              "total_r": -127.16,
+              "return_on_starting_equity_pct": -4.29,
+              "max_drawdown_realised_equity_pct": 5.06,
+              "average_days_held": 0.15,
+              "exit_reasons": {
+                "stop_loss": 141,
+                "take_profit": 29,
+                "time_stop": 3
+              }
+            },
+            "2026": {
+              "trades": 256,
+              "win_rate_pct": 21.88,
+              "profit_factor": 0.689,
+              "expectancy_r": -0.7643,
+              "t_stat": -11.6,
+              "total_r": -195.66,
+              "return_on_starting_equity_pct": -4.61,
+              "max_drawdown_realised_equity_pct": 7.01,
+              "average_days_held": 0.17,
+              "exit_reasons": {
+                "take_profit": 49,
+                "stop_loss": 198,
+                "time_stop": 9
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 613,
+            "win_rate_pct": 12.89,
+            "profit_factor": 0.101,
+            "expectancy_r": -1.1122,
+            "t_stat": -37.95,
+            "total_r": -681.77,
+            "return_on_starting_equity_pct": -8.81,
+            "max_drawdown_realised_equity_pct": 8.81,
+            "average_days_held": 0.04,
+            "exit_reasons": {
+              "stop_loss": 534,
+              "take_profit": 79
+            }
+          },
+          "ETHUSDT": {
+            "trades": 409,
+            "win_rate_pct": 33.01,
+            "profit_factor": 0.795,
+            "expectancy_r": -0.1274,
+            "t_stat": -2.02,
+            "total_r": -52.12,
+            "return_on_starting_equity_pct": -10.87,
+            "max_drawdown_realised_equity_pct": 15.03,
+            "average_days_held": 0.36,
+            "exit_reasons": {
+              "time_stop": 43,
+              "take_profit": 108,
+              "stop_loss": 258
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1186,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 164
+        }
+      },
+      "mixed_4bps": {
+        "splits": {
+          "overall": {
+            "trades": 626,
+            "win_rate_pct": 27.16,
+            "profit_factor": 0.672,
+            "expectancy_r": -0.4774,
+            "t_stat": -10.19,
+            "total_r": -298.86,
+            "return_on_starting_equity_pct": -19.95,
+            "max_drawdown_realised_equity_pct": 23.56,
+            "average_days_held": 0.25,
+            "exit_reasons": {
+              "stop_loss": 437,
+              "time_stop": 43,
+              "take_profit": 146
+            }
+          },
+          "development_2023_2024": {
+            "trades": 433,
+            "win_rate_pct": 25.17,
+            "profit_factor": 0.654,
+            "expectancy_r": -0.5971,
+            "t_stat": -11.17,
+            "total_r": -258.56,
+            "return_on_starting_equity_pct": -12.31,
+            "max_drawdown_realised_equity_pct": 18.03,
+            "average_days_held": 0.22,
+            "exit_reasons": {
+              "stop_loss": 307,
+              "time_stop": 31,
+              "take_profit": 95
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 193,
+            "win_rate_pct": 31.61,
+            "profit_factor": 0.697,
+            "expectancy_r": -0.2088,
+            "t_stat": -2.3,
+            "total_r": -40.3,
+            "return_on_starting_equity_pct": -7.64,
+            "max_drawdown_realised_equity_pct": 9.28,
+            "average_days_held": 0.31,
+            "exit_reasons": {
+              "stop_loss": 130,
+              "take_profit": 51,
+              "time_stop": 12
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 309,
+              "win_rate_pct": 22.33,
+              "profit_factor": 0.489,
+              "expectancy_r": -0.7428,
+              "t_stat": -13.63,
+              "total_r": -229.53,
+              "return_on_starting_equity_pct": -12.83,
+              "max_drawdown_realised_equity_pct": 15.41,
+              "average_days_held": 0.23,
+              "exit_reasons": {
+                "stop_loss": 225,
+                "time_stop": 28,
+                "take_profit": 56
+              }
+            },
+            "2024": {
+              "trades": 124,
+              "win_rate_pct": 32.26,
+              "profit_factor": 1.05,
+              "expectancy_r": -0.2341,
+              "t_stat": -1.91,
+              "total_r": -29.03,
+              "return_on_starting_equity_pct": 0.52,
+              "max_drawdown_realised_equity_pct": 2.93,
+              "average_days_held": 0.21,
+              "exit_reasons": {
+                "stop_loss": 82,
+                "take_profit": 39,
+                "time_stop": 3
+              }
+            },
+            "2025": {
+              "trades": 94,
+              "win_rate_pct": 29.79,
+              "profit_factor": 0.657,
+              "expectancy_r": -0.2482,
+              "t_stat": -1.9,
+              "total_r": -23.33,
+              "return_on_starting_equity_pct": -4.04,
+              "max_drawdown_realised_equity_pct": 5.02,
+              "average_days_held": 0.24,
+              "exit_reasons": {
+                "stop_loss": 66,
+                "take_profit": 25,
+                "time_stop": 3
+              }
+            },
+            "2026": {
+              "trades": 99,
+              "win_rate_pct": 33.33,
+              "profit_factor": 0.731,
+              "expectancy_r": -0.1714,
+              "t_stat": -1.36,
+              "total_r": -16.97,
+              "return_on_starting_equity_pct": -3.59,
+              "max_drawdown_realised_equity_pct": 6.02,
+              "average_days_held": 0.38,
+              "exit_reasons": {
+                "take_profit": 26,
+                "stop_loss": 64,
+                "time_stop": 9
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 217,
+            "win_rate_pct": 17.05,
+            "profit_factor": 0.082,
+            "expectancy_r": -1.0548,
+            "t_stat": -21.3,
+            "total_r": -228.9,
+            "return_on_starting_equity_pct": -5.66,
+            "max_drawdown_realised_equity_pct": 5.66,
+            "average_days_held": 0.05,
+            "exit_reasons": {
+              "stop_loss": 179,
+              "take_profit": 38
+            }
+          },
+          "ETHUSDT": {
+            "trades": 409,
+            "win_rate_pct": 32.52,
+            "profit_factor": 0.738,
+            "expectancy_r": -0.1711,
+            "t_stat": -2.78,
+            "total_r": -69.96,
+            "return_on_starting_equity_pct": -14.29,
+            "max_drawdown_realised_equity_pct": 18.17,
+            "average_days_held": 0.36,
+            "exit_reasons": {
+              "time_stop": 43,
+              "take_profit": 108,
+              "stop_loss": 258
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1401,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 775
+        }
+      },
+      "taker_8.5bps": {
+        "splits": {
+          "overall": {
+            "trades": 434,
+            "win_rate_pct": 30.18,
+            "profit_factor": 0.615,
+            "expectancy_r": -0.3182,
+            "t_stat": -5.62,
+            "total_r": -138.08,
+            "return_on_starting_equity_pct": -23.44,
+            "max_drawdown_realised_equity_pct": 26.67,
+            "average_days_held": 0.34,
+            "exit_reasons": {
+              "stop_loss": 279,
+              "time_stop": 43,
+              "take_profit": 112
+            }
+          },
+          "development_2023_2024": {
+            "trades": 241,
+            "win_rate_pct": 29.88,
+            "profit_factor": 0.634,
+            "expectancy_r": -0.3323,
+            "t_stat": -4.41,
+            "total_r": -80.09,
+            "return_on_starting_equity_pct": -12.42,
+            "max_drawdown_realised_equity_pct": 17.02,
+            "average_days_held": 0.36,
+            "exit_reasons": {
+              "stop_loss": 149,
+              "time_stop": 31,
+              "take_profit": 61
+            }
+          },
+          "validation_2025_2026": {
+            "trades": 193,
+            "win_rate_pct": 30.57,
+            "profit_factor": 0.592,
+            "expectancy_r": -0.3005,
+            "t_stat": -3.49,
+            "total_r": -57.99,
+            "return_on_starting_equity_pct": -11.03,
+            "max_drawdown_realised_equity_pct": 12.41,
+            "average_days_held": 0.31,
+            "exit_reasons": {
+              "stop_loss": 130,
+              "take_profit": 51,
+              "time_stop": 12
+            }
+          },
+          "by_year": {
+            "2023": {
+              "trades": 139,
+              "win_rate_pct": 23.74,
+              "profit_factor": 0.492,
+              "expectancy_r": -0.5032,
+              "t_stat": -5.7,
+              "total_r": -69.95,
+              "return_on_starting_equity_pct": -11.51,
+              "max_drawdown_realised_equity_pct": 14.03,
+              "average_days_held": 0.45,
+              "exit_reasons": {
+                "stop_loss": 88,
+                "time_stop": 28,
+                "take_profit": 23
+              }
+            },
+            "2024": {
+              "trades": 102,
+              "win_rate_pct": 38.24,
+              "profit_factor": 0.919,
+              "expectancy_r": -0.0994,
+              "t_stat": -0.78,
+              "total_r": -10.14,
+              "return_on_starting_equity_pct": -0.91,
+              "max_drawdown_realised_equity_pct": 3.47,
+              "average_days_held": 0.24,
+              "exit_reasons": {
+                "stop_loss": 61,
+                "take_profit": 38,
+                "time_stop": 3
+              }
+            },
+            "2025": {
+              "trades": 94,
+              "win_rate_pct": 28.72,
+              "profit_factor": 0.553,
+              "expectancy_r": -0.3488,
+              "t_stat": -2.83,
+              "total_r": -32.79,
+              "return_on_starting_equity_pct": -5.79,
+              "max_drawdown_realised_equity_pct": 6.34,
+              "average_days_held": 0.24,
+              "exit_reasons": {
+                "stop_loss": 66,
+                "take_profit": 25,
+                "time_stop": 3
+              }
+            },
+            "2026": {
+              "trades": 99,
+              "win_rate_pct": 32.32,
+              "profit_factor": 0.629,
+              "expectancy_r": -0.2546,
+              "t_stat": -2.11,
+              "total_r": -25.2,
+              "return_on_starting_equity_pct": -5.24,
+              "max_drawdown_realised_equity_pct": 7.31,
+              "average_days_held": 0.38,
+              "exit_reasons": {
+                "take_profit": 26,
+                "stop_loss": 64,
+                "time_stop": 9
+              }
+            }
+          }
+        },
+        "gate": {
+          "pass": false,
+          "checks": {
+            "trades>=100": true,
+            "pf>=1.25": false,
+            "expectancy>=+0.10R": false,
+            "validation_positive": false,
+            "max_dd<15%": false
+          }
+        },
+        "by_symbol": {
+          "BTCUSDT": {
+            "trades": 25,
+            "win_rate_pct": 12.0,
+            "profit_factor": 0.006,
+            "expectancy_r": -1.2422,
+            "t_stat": -10.83,
+            "total_r": -31.05,
+            "return_on_starting_equity_pct": -1.37,
+            "max_drawdown_realised_equity_pct": 1.37,
+            "average_days_held": 0.04,
+            "exit_reasons": {
+              "stop_loss": 21,
+              "take_profit": 4
+            }
+          },
+          "ETHUSDT": {
+            "trades": 409,
+            "win_rate_pct": 31.3,
+            "profit_factor": 0.63,
+            "expectancy_r": -0.2617,
+            "t_stat": -4.47,
+            "total_r": -107.03,
+            "return_on_starting_equity_pct": -22.07,
+            "max_drawdown_realised_equity_pct": 25.49,
+            "average_days_held": 0.36,
+            "exit_reasons": {
+              "time_stop": 43,
+              "take_profit": 108,
+              "stop_loss": 258
+            }
+          }
+        },
+        "sim_stats": {
+          "signals_generated": 1547,
+          "skipped_capacity": 0,
+          "skipped_reward_risk": 1113
+        }
+      }
+    }
+  }
+}

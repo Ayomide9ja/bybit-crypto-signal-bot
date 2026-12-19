@@ -32,6 +32,33 @@ The best candidate tested so far (v1 rules plus score ≥ 50) produced, after as
 
 That is roughly break-even after costs and **fails the project's live-trading gate**. Do not use it with real money expecting consistent profit. See `docs/BACKTEST_RESULTS.md`.
 
+## v2 research update (19 Dec 2026)
+
+I challenged whether v1 was the best possible construction and ran a
+predeclared v2 pass: seven spot variants (breadth, cross-sectional
+ranking, limit-pullback entry, trailing exit, regime-adaptive bounce,
+concentration cap, funding+breadth) and five futures long/short variants
+(symmetric trend, Donchian breakout/breakdown, regime-adaptive,
+small-target 1H intraday), plus a literal 5–40 chart-points test.
+
+Headlines:
+
+- **No variant passes the live gate.** The scheduled paper scanner stays
+  v1.1 spot, unchanged, until I decide otherwise.
+- Best candidate: **F1 symmetric futures long/short** — 252 trades,
+  PF 1.128, +0.067R overall; validation 2025–2026 PF 1.273, +0.128R.
+  Shorts are genuinely additive (80 trades, PF 1.106). Still paper-only:
+  development was weak and 2026 carries the result.
+- Literal 5–40 point targets on BTC cannot clear taker fees (40 points
+  ≈ 0.067% vs ~0.17% round-trip cost). Minimum sensible target is
+  ~0.5% of price; signals must be framed in points, %, ATR and R
+  together. Small-target 1H intraday variants lost heavily
+  (PF 0.40–0.56 over 2,000+ trades).
+
+Full audit, tables and decision: `docs/V2_RESEARCH.md`. Hypotheses were
+declared before testing in `research/V2_HYPOTHESES.md` and
+`research/FUTURES_HYPOTHESES.md`.
+
 ## Safety boundary
 
 - Public market data only.
@@ -96,6 +123,19 @@ python3 research/variant_research.py
 
 This compares the predeclared strategy families on 2023–2024 development data. Results are in `research/variant_development_results.json`.
 
+v2 research pass (spot variants, futures long/short, literal points):
+
+```bash
+python3 research/v2_research.py        # spot v2 variants + v1 audit
+python3 research/futures_research.py   # futures long/short variants
+python3 research/points_research.py    # literal 5-40 chart points
+```
+
+Hypotheses were declared before testing (`research/V2_HYPOTHESES.md`,
+`research/FUTURES_HYPOTHESES.md`); results in `research/v2_results.json`,
+`research/futures_results.json`, `research/points_results.json`, written
+up in `docs/V2_RESEARCH.md`. No variant passed the live gate.
+
 ## Tests
 
 ```bash
@@ -112,6 +152,10 @@ docs/BACKTEST_RESULTS.md      results, variants and gate decision
 docs/TEST_PLAN.md             paper forward-test protocol
 docs/backtest_results.json    full candidate backtest output
 research/variant_research.py  strategy-family comparison
+research/v2_research.py       spot v2 variants + quantified v1 audit
+research/futures_research.py  futures long/short variants
+research/points_research.py   literal 5-40 chart-points test
+docs/V2_RESEARCH.md           v2 audit, results and decision
 examples/sample_signal.md     what a signal card looks like
 ```
 
