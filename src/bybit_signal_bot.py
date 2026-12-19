@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-Kai Bybit Crypto Signal Bot (paper-first)
+Ayomide's Bybit Crypto Signal Bot (paper-first)
+
+Author: Ayomide Olaniran Timothy (@Ayomide9ja)
 
 Researches liquid USDT spot pairs and produces 1-4 day long-only swing signals:
 entry zone, stop loss, take profits, expiry, invalidation and position size.
@@ -36,7 +38,7 @@ from pathlib import Path
 from typing import Iterable, Optional
 
 BAR_MS = 4 * 60 * 60 * 1000
-USER_AGENT = "KaiBybitSignalBot/1.0 (+public-market-data-only)"
+USER_AGENT = "Ayomide9jaBybitSignalBot/1.0 (+public-market-data-only)"
 
 EXCLUDED_BASES = {
     "USDT", "USDC", "DAI", "FDUSD", "TUSD", "USDE", "USDS", "USD1", "PYUSD",
@@ -47,7 +49,7 @@ EXCLUDED_BASES = {
 
 # When Bybit data is unreachable and OKX is used as a fallback, restrict the
 # scan to established pairs that are normally listed on Bybit spot. This list
-# is a safety filter, not a guarantee: the user must still verify the pair on
+# is a safety filter, not a guarantee: I must still verify the pair on
 # Bybit. When Bybit itself answers, its live ticker list is used instead.
 BYBIT_KNOWN_SPOT_SYMBOLS = {
     "BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "ADAUSDT",
@@ -1095,7 +1097,7 @@ def backtest(args: argparse.Namespace) -> dict:
     validation = [t for t in trades if t["exit_time"][:4] in ("2025", "2026")]
 
     report = {
-        "strategy": "Kai Bybit Signal Bot v1.1 candidate: v1 rules plus score >= 50 (see docs/STRATEGY.md)",
+        "strategy": "Ayomide's Bybit Signal Bot v1.1 candidate: v1 rules plus score >= 50 (see docs/STRATEGY.md)",
         "historical_data": (
             "Binance Vision spot 4H archives used as a price-history proxy because "
             "Bybit's public API is country-blocked from the build machine. "

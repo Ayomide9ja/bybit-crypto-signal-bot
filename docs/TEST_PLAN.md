@@ -20,7 +20,7 @@ Find out whether the score ≥ 50 candidate behaves in live market conditions th
 - at least 8 weeks of forward testing, and
 - positive expectancy after costs, and
 - no single trade or single week explaining all the profit, and
-- drawdown behaviour the account holder can actually tolerate.
+- drawdown behaviour I can actually tolerate.
 
 Even then, the next step would be a tiny-live test with money whose loss would not matter — not full size.
 

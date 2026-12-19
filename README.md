@@ -1,6 +1,10 @@
-# Kai Bybit Crypto Signal Bot
+# Ayomide's Bybit Crypto Signal Bot
 
-A paper-first research bot for **1–4 day, long-only spot swing signals** on liquid USDT pairs.
+Hi, I'm **Ayomide Olaniran Timothy** ([@Ayomide9ja](https://github.com/Ayomide9ja)), an AWS Cloud / DevOps engineer based in Lagos, Nigeria.
+
+I built this project to research a simple question: can a disciplined bot scan Bybit spot pairs and find **1–4 day buy setups** with a clear entry, stop loss and take profit — without chasing hype or pretending every market move is an opportunity?
+
+This is my paper-first research bot for **1–4 day, long-only spot swing signals** on liquid USDT pairs. My rule is simple: evidence first, real money only if the numbers earn it.
 
 It scans the market on closed 4H candles and, only when every gate passes, produces a signal card with:
 
@@ -35,7 +39,7 @@ That is roughly break-even after costs and **fails the project's live-trading ga
 - No order can be placed by this code.
 - Spot, long-only, no leverage.
 - Default risk example: 0.5% of account per trade, maximum 4 concurrent positions, maximum 25% of account notional in one coin.
-- You review every signal and place any real trade yourself.
+- I review every signal myself and place any real trade manually.
 
 ## Data source
 
@@ -46,7 +50,7 @@ Always verify on Bybit before acting:
 1. the pair exists on Bybit spot;
 2. the live price is still inside the entry zone;
 3. the spread is acceptable;
-4. your account can trade that pair.
+4. my account can trade that pair.
 
 ## Run a scan
 

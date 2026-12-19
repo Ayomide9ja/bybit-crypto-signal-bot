@@ -1,5 +1,9 @@
 # Changelog
 
+## Personalization — 19 Dec 2026
+
+- Personalized the project as Ayomide Olaniran Timothy's (@Ayomide9ja) Bybit crypto signal bot across the README, source header and backtest metadata.
+
 ## v1.1.0 — 19 Dec 2026
 
 - Backtested v1 on Jan 2023–Nov 2026 4H data with fees/slippage: it failed the live gate.

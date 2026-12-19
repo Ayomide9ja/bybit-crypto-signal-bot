@@ -1,5 +1,5 @@
 {
-  "strategy": "Kai Bybit Signal Bot v1.1 candidate: v1 rules plus score >= 50 (see docs/STRATEGY.md)",
+  "strategy": "Ayomide's Bybit Signal Bot v1.1 candidate: v1 rules plus score >= 50 (see docs/STRATEGY.md)",
   "historical_data": "Binance Vision spot 4H archives used as a price-history proxy because Bybit's public API is country-blocked from the build machine. Live scanner tries Bybit first.",
   "period": "2023-01 to 2026-11 (complete months)",
   "symbols": [
