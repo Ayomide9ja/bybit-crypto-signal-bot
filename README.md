@@ -2,18 +2,20 @@
 
 Hi, I'm **Ayomide Olaniran Timothy** ([@Ayomide9ja](https://github.com/Ayomide9ja)), an AWS Cloud / DevOps engineer based in Lagos, Nigeria.
 
-I built this project to research a simple question: can a disciplined bot scan Bybit spot pairs and find **1–4 day buy setups** with a clear entry, stop loss and take profit — without chasing hype or pretending every market move is an opportunity?
+I built this project to research a simple question: can a disciplined bot scan Bybit perpetual futures and find **1–4 day long and short setups** with a clear entry, stop loss and take profit — without chasing hype or pretending every market move is an opportunity?
 
-This is my paper-first research bot for **1–4 day, long-only spot swing signals** on liquid USDT pairs. My rule is simple: evidence first, real money only if the numbers earn it.
+This is my paper-first research bot for **1–4 day F1 symmetric futures long/short paper signals** on liquid USDT perpetuals. My rule is simple: evidence first, real money only if the numbers earn it.
 
 It scans the market on closed 4H candles and, only when every gate passes, produces a signal card with:
 
-- entry zone and maximum chase price
-- stop loss
-- TP1 at +1R and TP2 at +2R
+- long or short direction
+- entry zone and direction-aware maximum chase price
+- structural stop loss
+- TP1 at +1R and TP2 at +2R, translated into points, % move, ATR and R
+- estimated fees, slippage/spread and funding, with net-after-costs TP1/TP2
 - 4-day time stop / expiry
 - score and the reasons the coin qualified
-- funding-rate context and crowded-long warning
+- funding guard against crowded-side entries
 - position-size example based on account size and risk percentage
 
 If nothing qualifies, it says **no trade**. That is a feature, not a failure.
@@ -22,15 +24,19 @@ If nothing qualifies, it says **no trade**. That is a feature, not a failure.
 
 **This version has not proven a live edge and must be paper-traded first.**
 
-The best candidate tested so far (v1 rules plus score ≥ 50) produced, after assumed fees/slippage:
+The live paper scanner now runs the **F1 symmetric futures long/short**
+candidate from the v2 research pass. After 8.5 bps/side costs plus funding:
 
-- 240 trades, Jan 2023–Nov 2026
-- 43.33% win rate
-- profit factor 1.045
-- expectancy +0.0296R per trade
-- validation period 2025–2026: profit factor 0.971, expectancy −0.0076R
+- 252 trades, Jan 2023–Nov 2026
+- profit factor 1.128, expectancy +0.067R
+- validation 2025–2026: profit factor 1.273, expectancy +0.128R
+- maximum realised drawdown 8.0%
 
-That is roughly break-even after costs and **fails the project's live-trading gate**. Do not use it with real money expecting consistent profit. See `docs/BACKTEST_RESULTS.md`.
+That is the best candidate found, but it still **fails the full live gate**
+(PF ≥ 1.25 and expectancy ≥ +0.10R overall), because development was weak
+and 2026 carries the result. It is a **paper forward test only**, reviewed
+after 50 closed paper signals or 8 weeks. Do not use it with real money
+expecting consistent profit. See `docs/V2_RESEARCH.md`.
 
 ## v2 research update (19 Dec 2026)
 
@@ -43,8 +49,9 @@ small-target 1H intraday), plus a literal 5–40 chart-points test.
 
 Headlines:
 
-- **No variant passes the live gate.** The scheduled paper scanner stays
-  v1.1 spot, unchanged, until I decide otherwise.
+- **No variant passes the live gate.** On 20 Dec 2026 I chose to switch
+  the scheduled paper scanner to F1 futures long/short for its paper
+  forward test; v1.1 spot remains available with `--strategy v1`.
 - Best candidate: **F1 symmetric futures long/short** — 252 trades,
   PF 1.128, +0.067R overall; validation 2025–2026 PF 1.273, +0.128R.
   Shorts are genuinely additive (80 trades, PF 1.106). Still paper-only:
@@ -64,25 +71,36 @@ declared before testing in `research/V2_HYPOTHESES.md` and
 - Public market data only.
 - No API key is read.
 - No order can be placed by this code.
-- Spot, long-only, no leverage.
-- Default risk example: 0.5% of account per trade, maximum 4 concurrent positions, maximum 25% of account notional in one coin.
+- USDT perpetual futures, long and short paper signals. No leverage is
+  recommended by the bot; size comes from stop distance and account risk.
+- Default risk example: 0.5% of account per trade, maximum 4 concurrent
+  paper positions, maximum 2 per direction, maximum 25% of account
+  notional in one coin.
 - I review every signal myself and place any real trade manually.
 
 ## Data source
 
-The scanner tries **Bybit public spot data first**. If Bybit's public API is unreachable from the machine running the bot, it falls back to OKX public spot data for established USDT pairs and labels the report `okx-fallback`.
+The scanner tries **Bybit public linear perpetual data first**. If Bybit's
+public API is unreachable from the machine running the bot (HTTP 403 country
+block), it falls back to OKX public USDT perpetual-swap data for established
+pairs and labels the report `okx-fallback`. Prices and funding differ
+between venues, and open-interest data is not used because F1 research did
+not include it.
 
 Always verify on Bybit before acting:
 
-1. the pair exists on Bybit spot;
-2. the live price is still inside the entry zone;
-3. the spread is acceptable;
-4. my account can trade that pair.
+1. the perpetual pair exists on Bybit;
+2. the live price is still inside the entry zone and has not passed the
+   maximum chase price;
+3. the spread and funding rate are acceptable;
+4. my account can trade that pair, with the stop well before liquidation
+   at whatever leverage I choose myself.
 
 ## Run a scan
 
 ```bash
 python3 src/bybit_signal_bot.py scan \
+  --strategy f1 \
   --source auto \
   --account 1000 \
   --risk-pct 0.5 \
@@ -93,6 +111,8 @@ python3 src/bybit_signal_bot.py scan \
 Useful options:
 
 ```bash
+--strategy f1         # futures long/short paper scanner (default)
+--strategy v1         # retained spot long-only research scanner
 --source bybit        # Bybit only; fail rather than fall back
 --source okx          # OKX public data only
 --top 40              # maximum universe size
@@ -145,7 +165,7 @@ python3 -m unittest discover -s tests -v
 ## Project layout
 
 ```text
-src/bybit_signal_bot.py       scanner, indicators, paper journal, backtester
+src/bybit_signal_bot.py       F1 futures scanner, v1 research scanner, indicators, paper journal, backtester
 tests/test_strategy.py        unit tests
 docs/STRATEGY.md              exact rules and reasoning
 docs/BACKTEST_RESULTS.md      results, variants and gate decision

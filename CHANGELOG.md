@@ -1,5 +1,24 @@
 # Changelog
 
+## F1 paper scanner switch — 20 Dec 2026
+
+- Ayomide chose to switch the scheduled paper scanner from v1.1 spot
+  long-only to **F1 symmetric futures long/short** and run an immediate
+  check. F1 rules match the predeclared research: BTC-regime-gated longs
+  and mirrored shorts, score ≥ 50, funding guard at ±0.10%/interval,
+  structural stop, TP1 +1R / TP2 +2R, 4-day time stop, max 4 concurrent
+  paper positions and max 2 per direction.
+- Signal cards now show direction, direction-aware entry zone/max chase,
+  points + % + ATR + R for stop/TP levels, estimated fees,
+  slippage/spread and funding, and net-after-costs TP1/TP2. Setups whose
+  TP2 target does not clear costs (at least ~0.5% and 3× round-trip cost)
+  are rejected.
+- Live data: Bybit linear perpetuals first; labelled OKX perpetual-swap
+  fallback when Bybit returns HTTP 403. Open interest is not used because
+  F1 research did not test it. v1.1 remains available via `--strategy v1`.
+- Still paper only: F1 failed the full live gate (PF 1.128, +0.067R;
+  validation PF 1.273). Review after 50 closed paper signals or 8 weeks.
+
 ## v2 research — 19 Dec 2026
 
 - Ran a predeclared v2 research pass after challenging whether v1 was the

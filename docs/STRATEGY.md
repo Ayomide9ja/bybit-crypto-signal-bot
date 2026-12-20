@@ -1,4 +1,43 @@
-# Strategy: relative-strength continuation, paper-first
+# Strategy: F1 symmetric futures long/short, paper-first
+
+## Current live paper scanner (from 20 Dec 2026)
+
+Ayomide switched the scheduled paper scanner to the **F1 symmetric
+futures long/short** candidate researched in `docs/V2_RESEARCH.md`
+(hypotheses predeclared in `research/FUTURES_HYPOTHESES.md`).
+
+- **Longs** use the v1.1 rules below exactly: BTC up-regime, trend stack
+  up, 7d relative strength ≥ +3pp vs BTC, RSI 52–70, not stretched,
+  near the 10d high, volume ≥ 1.10×, ATR% 0.8–6.0, score ≥ 50.
+- **Shorts** mirror them: BTC down-regime (close < EMA50, EMA20 < EMA50),
+  trend stack down with EMA50 falling, 7d relative weakness ≤ −3pp
+  (BTC itself 7d ≤ −3%), 3d return negative, RSI 30–48, no more than
+  1.2 ATR below EMA20, within 5% above the 10d low, volume ≥ 1.10×,
+  ATR% 0.8–6.0, mirrored score ≥ 50.
+- **Funding guard:** no long if funding > +0.10%/interval, no short if
+  funding < −0.10%/interval.
+- **Levels:** entry at signal close, entry zone 0.30 ATR in the trade
+  direction, max chase 0.50 ATR, structural stop (1.25 ATR / 12-bar swing
+  extreme), stop width 1.5–10%, TP1 +1R, TP2 +2R, 4-day time stop.
+- **Costs:** 8.5 bps/side assumed (5.5 bps taker fee + 3 bps
+  slippage/spread) plus estimated funding. TP2 must be at least ~0.5%
+  and at least 3× round-trip cost, with positive net-after-costs PnL,
+  or the setup is rejected. Every card shows points, %, ATR, R and
+  net-after-costs TP1/TP2.
+- **Portfolio caps:** max 4 concurrent paper positions, max 2 per
+  direction, max 25% of account notional per coin, 0.5% risk per trade
+  on the assumed 1,000 USDT paper account.
+- **Evidence:** 252 trades, PF 1.128, +0.067R, DD 8.0%; validation
+  PF 1.273 / +0.128R. Fails the full live gate, so paper forward test
+  only; review after 50 closed paper signals or 8 weeks.
+- **Live-data differences:** Bybit linear perpetuals first, labelled OKX
+  perpetual-swap fallback on HTTP 403; live top-liquid universe instead
+  of the fixed 24-pair research universe; no open-interest gate because
+  research did not test one.
+
+The v1.1 spot rules below are retained for research (`--strategy v1`).
+
+## v1.1 spot relative-strength continuation (research)
 
 ## Idea in one sentence
 
